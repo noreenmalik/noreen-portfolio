@@ -1,0 +1,13 @@
+body { font-family: Inter, Arial, sans-serif; background: #f7f7f7; padding: 20px; }
+.cv-page { background: #fff; padding: 28px; max-width: 794px; margin: 0 auto; color: #111; }
+.header { display:flex; justify-content:space-between; align-items:center; }
+.name { font-size:28px; font-weight:700; }
+.title { font-size:12px; font-weight:600; color:#0f4d4d; }
+.section-title { font-size:11px; text-transform:uppercase; margin-top:10px; margin-bottom:6px; color:#333; }
+.left-col { width:65%; float:left; }
+.right-col { width:30%; float:right; }
+.clearfix::after { content: ''; display: block; clear: both; }
+@media print {
+  body { background: white; }
+  @page { size: A4; margin: 20mm; }
+}
